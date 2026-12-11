@@ -1,0 +1,10 @@
+app/.chrome-shot-profile-*/
+**/Cache/
+**/Code Cache/
+**/GPUCache/
+node_modules/
+app/.chrome-*-profile*/
+app/.edge-*-profile*/
+app/.shot-profile*/
+app/edge-debug.log
+**/node_modules/

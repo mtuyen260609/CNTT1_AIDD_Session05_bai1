@@ -1,0 +1,64 @@
+﻿<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><title>UI evidence</title>
+<style>html,body{margin:0;width:100%;height:100%;overflow:hidden}iframe{width:100%;height:100%;border:0}#result{position:fixed;left:-10000px}</style>
+</head>
+<body>
+<div id="result"></div>
+<iframe id="app" src="http://localhost:5190" title="Ứng dụng đặt phòng"></iframe>
+<script>
+const result = document.querySelector('#result');
+const frame = document.querySelector('#app');
+const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+const waitFor = async (predicate, label) => {
+  for (let i = 0; i < 100; i++) { if (predicate()) return; await sleep(100); }
+  throw new Error('Timeout: ' + label);
+};
+const report = (data) => { result.textContent = JSON.stringify(data); document.title = 'DONE ' + data.state; };
+(async () => {
+  await waitFor(() => frame.contentDocument?.querySelectorAll('.app-nav button').length === 3, 'app mounted');
+  const doc = frame.contentDocument;
+  const win = frame.contentWindow;
+  const state = new URLSearchParams(location.search).get('state') || 'cards';
+  doc.querySelectorAll('.app-nav button')[2].click();
+  await waitFor(() => doc.querySelectorAll('.booking-card').length === 2, 'bookings loaded');
+  const initial = {
+    cards: doc.querySelectorAll('.booking-card').length,
+    dateTime: doc.querySelector('.booking-time')?.innerText,
+    buttonColor: win.getComputedStyle(doc.querySelector('.booking-card .btn-primary')).backgroundColor,
+    buttonRadius: win.getComputedStyle(doc.querySelector('.booking-card .btn-primary')).borderRadius,
+  };
+  if (initial.cards !== 2 || initial.dateTime !== 'Thứ Hai, 14/12, 09:00–10:00' || initial.buttonColor !== 'rgb(179, 18, 27)' || initial.buttonRadius !== '8px') throw new Error('Decision check failed: ' + JSON.stringify(initial));
+  if (state === 'confirmation') {
+    doc.querySelector('.booking-card button').click();
+    await waitFor(() => !!doc.querySelector('.booking-cancel-confirm'), 'inline confirmation');
+    const confirmation = doc.querySelector('.booking-cancel-confirm');
+    if (!confirmation.innerText.includes('Chắc chắn hủy')) throw new Error('Missing inline cancel confirmation');
+    report({state, initial, confirmation: confirmation.innerText});
+    return;
+  }
+  if (state === 'empty') {
+    const nativeFetch = win.fetch.bind(win);
+    win.fetch = (input, options) => String(input).includes('/cancel')
+      ? Promise.resolve(new Response('{"ok":true}', {status:200, headers:{'content-type':'application/json'}}))
+      : nativeFetch(input, options);
+    for (let n=0; n<2; n++) {
+      await waitFor(() => doc.querySelectorAll('.booking-card').length === 2-n, 'card count before cancel');
+      doc.querySelector('.booking-card button').click();
+      await waitFor(() => !!doc.querySelector('.booking-cancel-confirm'), 'confirmation before cancel');
+      doc.querySelector('.booking-cancel-confirm .btn-primary').click();
+      await waitFor(() => doc.querySelectorAll('.booking-card').length === 1-n, 'card removed after cancel');
+    }
+    const emptyState = doc.querySelector('.empty-state');
+    if (!emptyState?.innerText.includes('Bạn chưa có lịch đặt phòng nào.') || emptyState.querySelector('button')?.innerText !== 'Đặt phòng') throw new Error('Empty state mismatch');
+    const emptyText = emptyState.innerText;
+    emptyState.querySelector('button').click();
+    await waitFor(() => doc.querySelector('h1')?.innerText === 'Đặt phòng họp', 'empty state action');
+    report({state, initial, emptyText, bookingForm: !!doc.querySelector('form'), backendUnaffected:true});
+    return;
+  }
+  report({state, initial});
+})().catch(error => { report({state:'ERROR', error:String(error)}); });
+</script>
+</body></html>

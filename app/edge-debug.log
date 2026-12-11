@@ -1,0 +1,213 @@
+[26280:14008:1211/095120.251:ERROR:components\os_crypt\async\browser\os_crypt_win.cc:63] Failed to encrypt: The system cannot find the file specified. (0x2)
+[26280:10508:1211/095120.306:ERROR:chrome\installer\util\google_update_settings_win.cc:546] Failed opening key Software\Microsoft\EdgeUpdate\ClientStateMedium\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062} to set usagestats; result: 5
+[26280:10508:1211/095120.308:ERROR:chrome\installer\util\google_update_settings_win.cc:589] Failed opening key Software\Microsoft\EdgeUpdate\ClientStateMedium\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062} to set urlstats; result: 5
+[26280:14008:1211/095120.379:WARNING:chrome\installer\util\install_util.cc:532] GetProfileType failed; assuming non-temporary non-mandatory profile.: The system cannot find the file specified. (0x2)
+[26280:14140:1211/095125.860:ERROR:components\password_manager\core\browser\password_store\login_database_async_helper.cc:225] Encryption is not available.
+[26280:6776:1211/095125.869:ERROR:components\password_manager\core\browser\password_store\login_database_async_helper.cc:225] Encryption is not available.
+[26280:23656:1211/095126.072:ERROR:chrome\installer\util\google_update_settings_win.cc:546] Failed opening key Software\Microsoft\EdgeUpdate\ClientStateMedium\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062} to set usagestats; result: 5
+[26280:14008:1211/095126.073:ERROR:chrome\browser\ui\edge_window_tab_manager\api\wtm_interface_impl.cc:472] Failed to open registry key
+[26280:14008:1211/095126.075:ERROR:content\browser\gpu\gpu_process_host.cc:1097] GPU process exited unexpectedly: exit_code=-1073741790
+[26280:14008:1211/095126.075:WARNING:content\browser\gpu\gpu_process_host.cc:1566] The GPU process has crashed 1 time(s)
+[26280:10508:1211/095126.075:ERROR:components\viz\host\persistent_cache_sandboxed_file_factory.cc:157] Failed to open persistent cache files in directory "D:\Downloads\homework-session-05-bank\ex01\app\.browser-profile-2\GPUPersistentCache\DawnGraphiteCache\IJJICRHIKXILGDQE2YZMDJ6ISY4OJJCG", error: 0: The process cannot access the file because it is being used by another process. (0x20)
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:205] EventName: TransactionMicrosoftEdgeWin32
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:206] SessionId: 2205aa8a-cb9e-417a-aaa2-24b2f1400aa4
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:207] RecommendedTelemetryRegion: GLOBAL
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:209] IsInstrumentationError: 0
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: SamplingRate, value: 0.25
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: sessionid, value: 2205aa8a-cb9e-417a-aaa2-24b2f1400aa4
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: deviceprofiletelemetryid, value: 10f81a11864d9e62b684f69ec15320f13686c658ea2f035378c8e0fff9089521
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_MsaAccountCount, value: 1
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: appname, value: MicrosoftEdge
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: identityservice, value: Unknown
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_GenericAccountCount, value: 0
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: authoutcome, value: failed
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_AppId, value: com.microsoft.Edge
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_ActiveFlights, value: {"1005":1,"1012":1,"1020":1,"1028":1,"1038":1,"1041":1,"1048":1,"1053":1,"31":1,"40":1,"42":1,"44":1}
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_version, value: 12.0.1
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: appaudience, value: production
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: eventtype, value: authentication
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: correlationid, value: ab62de51-0659-400c-8dc1-981d8b5da648
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_Domain, value: com.microsoft.oneauth
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_Tag, value: 7q6ca
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_SystemErrorCode, value: -2147023584
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_ExecutionFlow, value: {"de":0,"ef":[{"t":"9zkae","tid":2,"ts":0,"l":2},{"t":"4p5fw","tid":2,"ts":0,"l":2},{"t":"4p5fv","tid":2,"ts":0,"l":2},{"t":"38umz","tid":2,"ts":0,"l":2},{"t":"4p5fv","tid":2,"ts":0,"l":2},{"t":"38umz","tid":2,"ts":0,"l":2},{"t":"646u1","tid":2,"ts":1,"l":2},{"t":"5k14z","tid":2,"ts":1,"l":2},{"t":"4s7uc","tid":2,"ts":1,"l":2},{"t":"4sufd","tid":2,"ts":1,"s":2,"l":2},{"t":"4swgg","tid":2,"ts":1,"s":1,"l":2},{"t":"4swgf","tid":2,"ts":1,"s":1,"l":2},{"t":"4swgi","tid":5,"ts":1,"s":1,"l":2},{"t":"8b2yn","tid":5,"ts":1,"l":2},{"t":"8dqkx","tid":5,"ts":1,"l":2},{"t":"8dqil","tid":5,"ts":1,"l":2},{"t":"8b2hr","tid":5,"ts":1,"l":2},{"t":"8b2hs","tid":5,"ts":1,"l":2},{"t":"5b8fg","tid":5,"ts":1,"l":2},{"t":"694nj","tid":5,"ts":1,"l":2,"a":10,"ie":0},{"t":"4dwil","tid":5,"ts":1,"l":2},{"t":"4wqnh","tid":5,"ts":2,"l":2},{"t":"5xbm9","tid":5,"ts":14,"l":2},{"t":"4ruy6","tid":5,"ts":14,"l":2},{"t":"694nk","tid":5,"ts":14,"l":2,"a":10,"ie":1},{"t":"8dqk1","tid":5,"ts":14,"l":2},{"t":"372tj","tid":5,"ts":14,"l":2},{"t":"646u1","tid":5,"ts":14,"l":2},{"t":"4c10b","tid":5,"ts":14,"l":2},{"t":"4c10a","tid":5,"ts":14,"l":2},{"t":"6b224","tid":5,"ts":14,"l":2},{"t":"49ayy","tid":5,"ts":15,"l":2},{"t":"7q6ca","tid":5,"ts":15,"e":1001,"l":4},{"t":"9vdpp","tid":5,"ts":15,"e":1001,"l":4},{"t":"9zkad","tid":5,"ts":15,"l":2}],"t":[{"a":0,"t":2},{"a":10,"t":13,"c":1}]}
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: error, value: 0
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_AadAccountCount, value: 0
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_ErrorCode, value: 1001
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: uploadid, value: b46607b9-ed1b-43fb-93cb-ec6d9f25252a
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: actiontype, value: oneauthtransaction
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: appver, value: 158.0.4370.61
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_api, value: signinsilently
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:228] Integer type data key: platform, value: 0
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:228] Integer type data key: count, value: 1
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:237] Integer64 type data key: duration_min, value: 15
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:237] Integer64 type data key: duration_max, value: 15
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:237] Integer64 type data key: endtime, value: 1796957486089
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:237] Integer64 type data key: duration_sum, value: 15
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:237] Integer64 type data key: starttime, value: 1796957486074
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:246] Bool type data key: FullDataClient, value: 1
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:246] Bool type data key: issilent, value: 1
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:205] EventName: ActionMicrosoftEdgeWin32
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:206] SessionId: 2205aa8a-cb9e-417a-aaa2-24b2f1400aa4
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:207] RecommendedTelemetryRegion: GLOBAL
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:209] IsInstrumentationError: 0
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: eventtype, value: authentication
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: sessionid, value: 2205aa8a-cb9e-417a-aaa2-24b2f1400aa4
+[26280:11020:1211/095126.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: appver, value: 158.0.4370.61
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: appname, value: MicrosoftEdge
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_version, value: 12.0.1
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: appaudience, value: production
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: identityservice, value: Unknown
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_msal_version, value: 12.0.1
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_is_successful, value: false
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_auth_flow, value: Broker
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_ExecutionFlow, value: {"de":0,"ef":[{"t":"9zkae","tid":2,"ts":0,"l":2},{"t":"4p5fw","tid":2,"ts":0,"l":2},{"t":"4p5fv","tid":2,"ts":0,"l":2},{"t":"38umz","tid":2,"ts":0,"l":2},{"t":"4p5fv","tid":2,"ts":0,"l":2},{"t":"38umz","tid":2,"ts":0,"l":2},{"t":"646u1","tid":2,"ts":1,"l":2},{"t":"5k14z","tid":2,"ts":1,"l":2},{"t":"4s7uc","tid":2,"ts":1,"l":2},{"t":"4sufd","tid":2,"ts":1,"s":2,"l":2},{"t":"4swgg","tid":2,"ts":1,"s":1,"l":2},{"t":"4swgf","tid":2,"ts":1,"s":1,"l":2},{"t":"4swgi","tid":5,"ts":1,"s":1,"l":2},{"t":"8b2yn","tid":5,"ts":1,"l":2},{"t":"8dqkx","tid":5,"ts":1,"l":2},{"t":"8dqil","tid":5,"ts":1,"l":2},{"t":"8b2hr","tid":5,"ts":1,"l":2},{"t":"8b2hs","tid":5,"ts":1,"l":2},{"t":"5b8fg","tid":5,"ts":1,"l":2},{"t":"694nj","tid":5,"ts":1,"l":2,"a":10,"ie":0},{"t":"4dwil","tid":5,"ts":1,"l":2},{"t":"4wqnh","tid":5,"ts":2,"l":2},{"t":"5xbm9","tid":5,"ts":14,"l":2},{"t":"4ruy6","tid":5,"ts":14,"l":2},{"t":"694nk","tid":5,"ts":14,"l":2,"a":10,"ie":1},{"t":"8dqk1","tid":5,"ts":14,"l":2},{"t":"372tj","tid":5,"ts":14,"l":2},{"t":"646u1","tid":5,"ts":14,"l":2},{"t":"4c10b","tid":5,"ts":14,"l":2},{"t":"4c10a","tid":5,"ts":14,"l":2},{"t":"6b224","tid":5,"ts":14,"l":2},{"t":"49ayy","tid":5,"ts":15,"l":2},{"t":"7q6ca","tid":5,"ts":15,"e":1001,"l":4},{"t":"9vdpp","tid":5,"ts":15,"e":1001,"l":4},{"t":"9zkad","tid":5,"ts":15,"l":2}],"t":[{"a":0,"t":2},{"a":10,"t":13,"c":1}]}
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_start_time, value: 2026-12-11T02:51:26.000Z
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_api_error_context, value: (pii)
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_original_authority, value: https://login.microsoftonline.com/consumers
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_broker_error_location, value: 7q6ca
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_additional_query_parameters_count, value: 1
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_authority_type, value: Unknown
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_api_error_tag, value: 7q6ca
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: deviceprofiletelemetryid, value: 10f81a11864d9e62b684f69ec15320f13686c658ea2f035378c8e0fff9089521
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_all_error_tags, value: 7q6ca|7q6ca
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_time_in_queue_ms, value: 0
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_request_duration, value: 13
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_api_status_code, value: StatusInternal::Unexpected
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_broker_app_used, value: true
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_authorization_type, value: WindowsIntegratedAuth
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: authoutcome, value: failed
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: SamplingRate, value: 0.25
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: errordescription, value: 
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_api_name, value: SignInSilently
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: error, value: 1001
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_api_error_code, value: -2147023584
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_correlation_id, value: ab62de51-0659-400c-8dc1-981d8b5da648
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: uploadid, value: 87bcc6d7-42b7-4fc1-9654-1afa76598d27
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_was_request_throttled, value: false
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: promptreasoncorrelationid, value: 
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_transactionuploadid, value: b46607b9-ed1b-43fb-93cb-ec6d9f25252a
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_client_id, value: 82864fa0-ed49-4711-8395-a0e6003dca1f
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: correlationid, value: ab62de51-0659-400c-8dc1-981d8b5da648
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: actiontype, value: msal
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_request_eligible_for_broker, value: true
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: errorsource, value: none
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_stop_time, value: 2026-12-11T02:51:26.000Z
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_api, value: signinsilently
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:228] Integer type data key: platform, value: 0
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:228] Integer type data key: count, value: 1
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:237] Integer64 type data key: duration_min, value: 15
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:237] Integer64 type data key: duration_max, value: 15
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:237] Integer64 type data key: endtime, value: 1796957486089
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:237] Integer64 type data key: duration_sum, value: 15
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:237] Integer64 type data key: starttime, value: 1796957486074
+[26280:11020:1211/095126.092:INFO:components\edge_auth\oneauth\oneauth_config.cc:246] Bool type data key: FullDataClient, value: 1
+[26280:14008:1211/095126.145:WARNING:chrome\browser\extensions\external_registry_loader_win.cc:283] Error observing HKLM: 5
+[26280:14008:1211/095126.145:WARNING:chrome\browser\extensions\external_registry_loader_win.cc:294] Error observing HKCU: Access is denied. (0x5)
+[26280:14008:1211/095126.167:ERROR:content\browser\gpu\gpu_process_host.cc:1097] GPU process exited unexpectedly: exit_code=-1073741790
+[26280:14008:1211/095126.167:WARNING:content\browser\gpu\gpu_process_host.cc:1566] The GPU process has crashed 2 time(s)
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:205] EventName: TransactionMicrosoftEdgeWin32
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:206] SessionId: 2205aa8a-cb9e-417a-aaa2-24b2f1400aa4
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:207] RecommendedTelemetryRegion: GLOBAL
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:209] IsInstrumentationError: 0
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: SamplingRate, value: 0.25
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: sessionid, value: 2205aa8a-cb9e-417a-aaa2-24b2f1400aa4
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: deviceprofiletelemetryid, value: 10f81a11864d9e62b684f69ec15320f13686c658ea2f035378c8e0fff9089521
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_MsaAccountCount, value: 1
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: appname, value: MicrosoftEdge
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: identityservice, value: Unknown
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_GenericAccountCount, value: 0
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: authoutcome, value: failed
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_AppId, value: com.microsoft.Edge
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_ActiveFlights, value: {"1005":1,"1012":1,"1020":1,"1028":1,"1038":1,"1041":1,"1048":1,"1053":1,"31":1,"40":1,"42":1,"44":1}
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_version, value: 12.0.1
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: appaudience, value: production
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: eventtype, value: authentication
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: correlationid, value: a10d9446-c39e-4eb6-8fa9-f1dbb8f23c55
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_Domain, value: com.microsoft.oneauth
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_Tag, value: 7q6ca
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_SystemErrorCode, value: -2147023584
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_ExecutionFlow, value: {"de":0,"ef":[{"t":"9zkae","tid":9,"ts":0,"l":2},{"t":"4p5fw","tid":9,"ts":0,"l":2},{"t":"4p5fv","tid":9,"ts":0,"l":2},{"t":"38umz","tid":9,"ts":0,"l":2},{"t":"4p5fv","tid":9,"ts":0,"l":2},{"t":"38umz","tid":9,"ts":0,"l":2},{"t":"646u1","tid":9,"ts":0,"l":2},{"t":"5k14z","tid":9,"ts":0,"l":2},{"t":"4s7uc","tid":9,"ts":0,"l":2},{"t":"4sufd","tid":9,"ts":0,"s":5,"l":2},{"t":"4swgg","tid":9,"ts":0,"s":5,"l":2},{"t":"4swgf","tid":9,"ts":0,"s":1,"l":2},{"t":"4swgi","tid":6,"ts":0,"s":5,"l":2},{"t":"8b2yn","tid":6,"ts":0,"l":2},{"t":"8dqkx","tid":6,"ts":0,"l":2},{"t":"8dqil","tid":6,"ts":0,"l":2},{"t":"8b2hr","tid":6,"ts":0,"l":2},{"t":"8b2hs","tid":6,"ts":0,"l":2},{"t":"5b8fg","tid":6,"ts":0,"l":2},{"t":"694nj","tid":6,"ts":0,"l":2,"a":10,"ie":0},{"t":"4dwil","tid":6,"ts":0,"l":2},{"t":"4wqnh","tid":6,"ts":0,"l":2},{"t":"5xbm9","tid":6,"ts":3,"l":2},{"t":"4ruy6","tid":6,"ts":3,"l":2},{"t":"694nk","tid":6,"ts":3,"l":2,"a":10,"ie":1},{"t":"8dqk1","tid":6,"ts":3,"l":2},{"t":"372tj","tid":6,"ts":3,"l":2},{"t":"646u1","tid":6,"ts":3,"l":2},{"t":"4c10b","tid":6,"ts":3,"l":2},{"t":"4c10a","tid":6,"ts":3,"l":2},{"t":"6b224","tid":6,"ts":3,"l":2},{"t":"49ayy","tid":6,"ts":3,"l":2},{"t":"7q6ca","tid":6,"ts":3,"e":1001,"l":4},{"t":"9vdpp","tid":6,"ts":3,"e":1001,"l":4},{"t":"9zkad","tid":6,"ts":3,"l":2}],"t":[{"a":0,"t":0},{"a":10,"t":3,"c":1}]}
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: error, value: 0
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_AadAccountCount, value: 0
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_ErrorCode, value: 1001
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: uploadid, value: 04868767-8459-4b7b-a7f1-abe3fd7e79e0
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: actiontype, value: oneauthtransaction
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: appver, value: 158.0.4370.61
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_api, value: signinsilently
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:228] Integer type data key: platform, value: 0
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:228] Integer type data key: count, value: 1
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:237] Integer64 type data key: duration_min, value: 3
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:237] Integer64 type data key: duration_max, value: 3
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:237] Integer64 type data key: endtime, value: 1796957486171
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:237] Integer64 type data key: duration_sum, value: 3
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:237] Integer64 type data key: starttime, value: 1796957486168
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:246] Bool type data key: FullDataClient, value: 1
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:246] Bool type data key: issilent, value: 1
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:205] EventName: ActionMicrosoftEdgeWin32
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:206] SessionId: 2205aa8a-cb9e-417a-aaa2-24b2f1400aa4
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:207] RecommendedTelemetryRegion: GLOBAL
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:209] IsInstrumentationError: 0
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: eventtype, value: authentication
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: sessionid, value: 2205aa8a-cb9e-417a-aaa2-24b2f1400aa4
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: appver, value: 158.0.4370.61
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: appname, value: MicrosoftEdge
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_version, value: 12.0.1
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: appaudience, value: production
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: identityservice, value: Unknown
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_msal_version, value: 12.0.1
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_is_successful, value: false
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_auth_flow, value: Broker
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_ExecutionFlow, value: {"de":0,"ef":[{"t":"9zkae","tid":9,"ts":0,"l":2},{"t":"4p5fw","tid":9,"ts":0,"l":2},{"t":"4p5fv","tid":9,"ts":0,"l":2},{"t":"38umz","tid":9,"ts":0,"l":2},{"t":"4p5fv","tid":9,"ts":0,"l":2},{"t":"38umz","tid":9,"ts":0,"l":2},{"t":"646u1","tid":9,"ts":0,"l":2},{"t":"5k14z","tid":9,"ts":0,"l":2},{"t":"4s7uc","tid":9,"ts":0,"l":2},{"t":"4sufd","tid":9,"ts":0,"s":5,"l":2},{"t":"4swgg","tid":9,"ts":0,"s":5,"l":2},{"t":"4swgf","tid":9,"ts":0,"s":1,"l":2},{"t":"4swgi","tid":6,"ts":0,"s":5,"l":2},{"t":"8b2yn","tid":6,"ts":0,"l":2},{"t":"8dqkx","tid":6,"ts":0,"l":2},{"t":"8dqil","tid":6,"ts":0,"l":2},{"t":"8b2hr","tid":6,"ts":0,"l":2},{"t":"8b2hs","tid":6,"ts":0,"l":2},{"t":"5b8fg","tid":6,"ts":0,"l":2},{"t":"694nj","tid":6,"ts":0,"l":2,"a":10,"ie":0},{"t":"4dwil","tid":6,"ts":0,"l":2},{"t":"4wqnh","tid":6,"ts":0,"l":2},{"t":"5xbm9","tid":6,"ts":3,"l":2},{"t":"4ruy6","tid":6,"ts":3,"l":2},{"t":"694nk","tid":6,"ts":3,"l":2,"a":10,"ie":1},{"t":"8dqk1","tid":6,"ts":3,"l":2},{"t":"372tj","tid":6,"ts":3,"l":2},{"t":"646u1","tid":6,"ts":3,"l":2},{"t":"4c10b","tid":6,"ts":3,"l":2},{"t":"4c10a","tid":6,"ts":3,"l":2},{"t":"6b224","tid":6,"ts":3,"l":2},{"t":"49ayy","tid":6,"ts":3,"l":2},{"t":"7q6ca","tid":6,"ts":3,"e":1001,"l":4},{"t":"9vdpp","tid":6,"ts":3,"e":1001,"l":4},{"t":"9zkad","tid":6,"ts":3,"l":2}],"t":[{"a":0,"t":0},{"a":10,"t":3,"c":1}]}
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_start_time, value: 2026-12-11T02:51:26.000Z
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_api_error_context, value: (pii)
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_original_authority, value: https://login.microsoftonline.com/consumers
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_broker_error_location, value: 7q6ca
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_additional_query_parameters_count, value: 1
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_authority_type, value: Unknown
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_api_error_tag, value: 7q6ca
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: deviceprofiletelemetryid, value: 10f81a11864d9e62b684f69ec15320f13686c658ea2f035378c8e0fff9089521
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_all_error_tags, value: 7q6ca|7q6ca
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_time_in_queue_ms, value: 0
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_request_duration, value: 3
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_api_status_code, value: StatusInternal::Unexpected
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_broker_app_used, value: true
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_authorization_type, value: WindowsIntegratedAuth
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: authoutcome, value: failed
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: SamplingRate, value: 0.25
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: errordescription, value: 
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_api_name, value: SignInSilently
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: error, value: 1001
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_api_error_code, value: -2147023584
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_correlation_id, value: a10d9446-c39e-4eb6-8fa9-f1dbb8f23c55
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: uploadid, value: c5656be6-8079-4ae3-b119-9a8b559004c3
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_was_request_throttled, value: false
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: promptreasoncorrelationid, value: 
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_transactionuploadid, value: 04868767-8459-4b7b-a7f1-abe3fd7e79e0
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_client_id, value: 82864fa0-ed49-4711-8395-a0e6003dca1f
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: correlationid, value: a10d9446-c39e-4eb6-8fa9-f1dbb8f23c55
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: actiontype, value: msal
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_request_eligible_for_broker, value: true
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: errorsource, value: none
+[26280:9256:1211/095126.171:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: MSAL_stop_time, value: 2026-12-11T02:51:26.000Z
+[26280:9256:1211/095126.173:INFO:components\edge_auth\oneauth\oneauth_config.cc:219] String type data key: oneauth_api, value: signinsilently
+[26280:9256:1211/095126.173:INFO:components\edge_auth\oneauth\oneauth_config.cc:228] Integer type data key: platform, value: 0
+[26280:9256:1211/095126.173:INFO:components\edge_auth\oneauth\oneauth_config.cc:228] Integer type data key: count, value: 1
+[26280:9256:1211/095126.173:INFO:components\edge_auth\oneauth\oneauth_config.cc:237] Integer64 type data key: duration_min, value: 3
+[26280:9256:1211/095126.173:INFO:components\edge_auth\oneauth\oneauth_config.cc:237] Integer64 type data key: duration_max, value: 3
+[26280:9256:1211/095126.173:INFO:components\edge_auth\oneauth\oneauth_config.cc:237] Integer64 type data key: endtime, value: 1796957486171
+[26280:9256:1211/095126.173:INFO:components\edge_auth\oneauth\oneauth_config.cc:237] Integer64 type data key: duration_sum, value: 3
+[26280:9256:1211/095126.173:INFO:components\edge_auth\oneauth\oneauth_config.cc:237] Integer64 type data key: starttime, value: 1796957486168
+[26280:9256:1211/095126.173:INFO:components\edge_auth\oneauth\oneauth_config.cc:246] Bool type data key: FullDataClient, value: 1
+[26280:23656:1211/095126.189:ERROR:components\viz\host\persistent_cache_sandboxed_file_factory.cc:157] Failed to open persistent cache files in directory "D:\Downloads\homework-session-05-bank\ex01\app\.browser-profile-2\GPUPersistentCache\DawnGraphiteCache\IJJICRHIKXILGDQE2YZMDJ6ISY4OJJCG", error: 0: The process cannot access the file because it is being used by another process. (0x20)
+[26280:14008:1211/095126.196:ERROR:content\browser\gpu\gpu_process_host.cc:1097] GPU process exited unexpectedly: exit_code=-1073741790
+[26280:14008:1211/095126.196:WARNING:content\browser\gpu\gpu_process_host.cc:1566] The GPU process has crashed 3 time(s)
+[26280:10508:1211/095126.197:ERROR:components\viz\host\persistent_cache_sandboxed_file_factory.cc:157] Failed to open persistent cache files in directory "D:\Downloads\homework-session-05-bank\ex01\app\.browser-profile-2\GPUPersistentCache\DawnGraphiteCache\IJJICRHIKXILGDQE2YZMDJ6ISY4OJJCG", error: 0: The process cannot access the file because it is being used by another process. (0x20)
+[26280:14008:1211/095126.216:ERROR:content\browser\gpu\gpu_process_host.cc:1097] GPU process exited unexpectedly: exit_code=-1073741790
+[26280:14008:1211/095126.216:WARNING:content\browser\gpu\gpu_process_host.cc:1566] The GPU process has crashed 4 time(s)
+[26280:14008:1211/095126.232:ERROR:content\browser\gpu\gpu_process_host.cc:1097] GPU process exited unexpectedly: exit_code=-1073741790
+[26280:14008:1211/095126.232:WARNING:content\browser\gpu\gpu_process_host.cc:1566] The GPU process has crashed 5 time(s)
+[26280:23656:1211/095126.234:ERROR:components\viz\host\persistent_cache_sandboxed_file_factory.cc:157] Failed to open persistent cache files in directory "D:\Downloads\homework-session-05-bank\ex01\app\.browser-profile-2\GPUPersistentCache\DawnGraphiteCache\IJJICRHIKXILGDQE2YZMDJ6ISY4OJJCG", error: 0: The process cannot access the file because it is being used by another process. (0x20)
+[26280:14008:1211/095126.247:ERROR:content\browser\gpu\gpu_process_host.cc:1097] GPU process exited unexpectedly: exit_code=-1073741790
+[26280:14008:1211/095126.247:WARNING:content\browser\gpu\gpu_process_host.cc:1566] The GPU process has crashed 6 time(s)
+[26280:14008:1211/095126.247:FATAL:content\browser\gpu\gpu_data_manager_impl_private.cc:404] GPU process isn't usable. Goodbye.
