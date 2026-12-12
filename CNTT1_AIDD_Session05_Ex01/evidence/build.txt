@@ -1,0 +1,1 @@
+﻿Build: npm run build in ex01/app. Exit 0. Vite 7.1.5, 31 modules, built in 1.27s. Packaged source copied unchanged. Browser verification not rerun.
